@@ -74,3 +74,8 @@ button{padding:11px}
 .focus,body{font-size:16px}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.cv{display:inline-block;padding:9px 0;text-decoration:underline;text-underline-offset:5px}
+.hero .actions{gap:10px 18px}
+.hero .actions a{white-space:nowrap}
+#experience>.pair h4{font-size:23px}
+@media(max-width:480px){.hero .actions .btn{width:100%;text-align:center}}
